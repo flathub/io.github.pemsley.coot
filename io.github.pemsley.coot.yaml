@@ -740,7 +740,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/pemsley/coot.git
-        commit: 97c818748ee464282ff41a7b82d83263df36d183
+        commit: 0ff51d1d2ca2b1c1da3c5deef93deee4a26d193a
         x-checker-data:
           type: git
           tag-pattern: ^Release-([0-9]+(?:\.[0-9]+)*)$
