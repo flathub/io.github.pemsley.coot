@@ -358,7 +358,7 @@ modules:
     sources:
       - type: archive
         url: https://www.prevanders.net/libdwarf-2.3.4.tar.xz
-        sha256: b5364136bc8b43d54e2ada822f393c83b203b061f150c38f4ea18ca27a2c2c67
+        sha256: 099e338ee44e4e34817c8ecce5a88c591dc03a60abeb86f9180f0b89357821a8
         x-checker-data:
           type: anitya
           project-id: 1597
