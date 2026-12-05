@@ -357,8 +357,8 @@ modules:
       cflags: -O2 -fno-strict-aliasing -Wno-narrowing -fPIC -DNDEBUG
     sources:
       - type: archive
-        url: https://www.prevanders.net/libdwarf-2.3.3.tar.xz
-        sha256: bde13d1c49be6f2467326a6e0b3919247471455d16eefc3c6be26c7d4baca36a
+        url: https://www.prevanders.net/libdwarf-2.3.4.tar.xz
+        sha256: b5364136bc8b43d54e2ada822f393c83b203b061f150c38f4ea18ca27a2c2c67
         x-checker-data:
           type: anitya
           project-id: 1597
@@ -696,8 +696,8 @@ modules:
       - -D_systemd=true
     sources:
       - type: archive
-        url: https://gitlab.gnome.org/GNOME/vte/-/archive/0.84.2/vte-0.84.2.tar.gz
-        sha256: d4fc847ef0c322de3ed5d12f4e5071a8443cb4ec7a1db90cd5e646b875cd2fea
+        url: https://gitlab.gnome.org/GNOME/vte/-/archive/0.84.3/vte-0.84.3.tar.gz
+        sha256: 4f6ead5a2ec41ac2cbd2a46d4b4e6765e180a310748a6bcc81b00be101e17aed
         x-checker-data:
           type: anitya
           project-id: 10895
