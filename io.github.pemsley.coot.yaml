@@ -300,25 +300,25 @@ modules:
       - type: patch
         path: patches/gd.h.patch
 
-  # - name: raster3d
-  #   buildsystem: simple
-  #   build-options:
-  #     cxxflags: -O2 -fno-strict-aliasing -Wno-narrowing -fPIC -DNDEBUG
-  #   build-commands:
-  #     - make linux
-  #     - make all
-  #     - make install
-  #   sources:
-  #     - type: archive
-  #       url: http://www.bmsc.washington.edu/raster3d/Raster3D_3.0-9.tar.gz
-  #       sha256: 063edf90f107a57268a69b0801f6b7ff3a358bd596d1d617656611431033fa3a
-  #       x-checker-data:
-  #         type: html
-  #         url: http://www.bmsc.washington.edu/raster3d/
-  #         version-pattern: Raster3D_([\d\.-]+)\.tar
-  #         url-template: http://www.bmsc.washington.edu/raster3d/Raster3D_$version.tar.gz
-  #     - type: patch
-  #       path: patches/fix-raster3d-Makefile.template.patch
+  - name: raster3d
+    buildsystem: simple
+    build-options:
+      cxxflags: -O2 -fno-strict-aliasing -Wno-narrowing -fPIC -DNDEBUG
+    build-commands:
+      - make linux
+      - make all
+      - make install
+    sources:
+      - type: archive
+        url: http://www.bmsc.washington.edu/raster3d/Raster3D_3.0-9.tar.gz
+        sha256: 063edf90f107a57268a69b0801f6b7ff3a358bd596d1d617656611431033fa3a
+        x-checker-data:
+          type: html
+          url: http://www.bmsc.washington.edu/raster3d/
+          version-pattern: Raster3D_([\d\.-]+)\.tar
+          url-template: http://www.bmsc.washington.edu/raster3d/Raster3D_$version.tar.gz
+      - type: patch
+        path: patches/fix-raster3d-Makefile.template.patch
 
   - name: boost
     buildsystem: simple
@@ -357,8 +357,8 @@ modules:
       cflags: -O2 -fno-strict-aliasing -Wno-narrowing -fPIC -DNDEBUG
     sources:
       - type: archive
-        url: https://www.prevanders.net/libdwarf-2.3.3.tar.xz
-        sha256: bde13d1c49be6f2467326a6e0b3919247471455d16eefc3c6be26c7d4baca36a
+        url: https://www.prevanders.net/libdwarf-2.3.4.tar.xz
+        sha256: 099e338ee44e4e34817c8ecce5a88c591dc03a60abeb86f9180f0b89357821a8
         x-checker-data:
           type: anitya
           project-id: 1597
@@ -380,8 +380,8 @@ modules:
       ldflags: -L/app/lib -lopenblas
     sources:
       - type: archive
-        url: https://ftp.gnu.org/gnu/gsl/gsl-2.8.tar.gz
-        sha256: 6a99eeed15632c6354895b1dd542ed5a855c0f15d9ad1326c6fe2b2c9e423190
+        url: https://ftp.gnu.org/gnu/gsl/gsl-2.9.tar.gz
+        sha256: 9af74cd9f2dde82f36eb9bab12b6c56e408f2f635f56e0b117cb29ba6dd1b31e
         x-checker-data:
           type: anitya
           project-id: 1267
@@ -572,8 +572,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/rdkit/rdkit
-        tag: Release_2026_09_2
-        commit: f86b7dc9b31e2531200bbd1f54589bcbd968bb05
+        tag: Release_2026_09_3
+        commit: 2b54009e0b381fa12447402412dd0701d16f8138
         x-checker-data:
           type: git
           tag-pattern: ^Release_([0-9]+_[0-9]+_[0-9]+)$
@@ -656,8 +656,8 @@ modules:
       - -DBUILD_SHARED_LIBS=ON
     sources:
       - type: archive
-        url: https://github.com/simdutf/simdutf/archive/refs/tags/v9.4.0.tar.gz
-        sha256: 361555059c963a1e5d78f3c7d42f35a19722b0333e6385994ff0fe7d80a5786a
+        url: https://github.com/simdutf/simdutf/archive/refs/tags/v9.5.1.tar.gz
+        sha256: c04207d091ad016f2b770f54b27987b9180e4dc303e758b990e7573d28eefa0d
         x-checker-data:
           type: anitya
           project-id: 378662
@@ -673,8 +673,8 @@ modules:
       - -DFASTFLOAT_BENCHMARKS=OFF
     sources:
       - type: archive
-        url: https://github.com/fastfloat/fast_float/archive/refs/tags/v8.4.0.tar.gz
-        sha256: 0bf4277827259720028bbef6c11d400f07482608bea5952b289baaef6af141a4
+        url: https://github.com/fastfloat/fast_float/archive/refs/tags/v9.0.0.tar.gz
+        sha256: cfba46a91942ccf9261a442f3e07b7b3e08f59cf50cbcaeff2c442732f2441d7
         x-checker-data:
           type: anitya
           project-id: 214353
@@ -696,8 +696,8 @@ modules:
       - -D_systemd=true
     sources:
       - type: archive
-        url: https://gitlab.gnome.org/GNOME/vte/-/archive/0.84.2/vte-0.84.2.tar.gz
-        sha256: d4fc847ef0c322de3ed5d12f4e5071a8443cb4ec7a1db90cd5e646b875cd2fea
+        url: https://gitlab.gnome.org/GNOME/vte/-/archive/0.84.3/vte-0.84.3.tar.gz
+        sha256: 4f6ead5a2ec41ac2cbd2a46d4b4e6765e180a310748a6bcc81b00be101e17aed
         x-checker-data:
           type: anitya
           project-id: 10895
