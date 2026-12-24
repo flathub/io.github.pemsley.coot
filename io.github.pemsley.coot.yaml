@@ -335,8 +335,8 @@ modules:
       - /share/boost
     sources:
       - type: archive
-        url: https://github.com/boostorg/boost/releases/download/boost-1.92.0/boost-1.92.0-b2-nodocs.tar.xz
-        sha256: ea7b982002cc9dfbe59b0b217b206f470dc75f3de0bb2973d844118934d82411
+        url: https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-b2-nodocs.tar.xz
+        sha256: 1baff5ff15cf3a36b09711761b2487bab4ad8a32b752419e60ea0c99ee04320f
         x-checker-data:
           type: anitya
           project-id: 6845
@@ -673,8 +673,8 @@ modules:
       - -DFASTFLOAT_BENCHMARKS=OFF
     sources:
       - type: archive
-        url: https://github.com/fastfloat/fast_float/archive/refs/tags/v9.0.1.tar.gz
-        sha256: d17f29096a4a05562eff5f9480deac1173ba860c39c44e46e974de7536a5ae8c
+        url: https://github.com/fastfloat/fast_float/archive/refs/tags/v9.0.2.tar.gz
+        sha256: 9626c2e310e0ae2f96efb971ccfa612c92fe9a3a4b13620098bf95feaf9b25a6
         x-checker-data:
           type: anitya
           project-id: 214353
@@ -740,8 +740,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/pemsley/coot.git
-        tag: Release-1.3.5
-        commit: 38535942aef7fa7e4e21f3d0e14de45a54f79141
+        tag: Release-1.3.6
+        commit: c9866d436bd5bc5f1385c2588b17f49989aeb388
         x-checker-data:
           type: git
           tag-pattern: ^Release-([0-9]+(?:\.[0-9]+)*)$
