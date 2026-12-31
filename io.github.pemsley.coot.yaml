@@ -106,8 +106,8 @@ modules:
           --config-settings="cmake.args=-Dnanobind_DIR=/app/lib/python3.13/site-packages/nanobind/cmake"
     sources:
       - type: archive
-        url: https://files.pythonhosted.org/packages/cd/81/6296c8e438209f49ef7209834a8b7215051b7f5cfaaf257e95d21d6d5605/servalcat-0.4.142.tar.gz
-        sha256: 37a0ecd8e880abf8fa1ab17584cee077023b29506612622abc21b73aebd5bdd8
+        url: https://files.pythonhosted.org/packages/bc/44/a79ab40b14ce3bf380ccac07c4ba3053f90c0c4f9f6bb371ea3304ac3fb6/servalcat-0.5.0.tar.gz
+        sha256: 1eb4fbf52080caeee96d1deaf52b3bd3b1eb7e10c15a2b60b23fbdef57a441fc
         x-checker-data:
           type: pypi
           name: servalcat
@@ -335,8 +335,8 @@ modules:
       - /share/boost
     sources:
       - type: archive
-        url: https://github.com/boostorg/boost/releases/download/boost-1.92.0/boost-1.92.0-b2-nodocs.tar.xz
-        sha256: ea7b982002cc9dfbe59b0b217b206f470dc75f3de0bb2973d844118934d82411
+        url: https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-b2-nodocs.tar.xz
+        sha256: 1baff5ff15cf3a36b09711761b2487bab4ad8a32b752419e60ea0c99ee04320f
         x-checker-data:
           type: anitya
           project-id: 6845
