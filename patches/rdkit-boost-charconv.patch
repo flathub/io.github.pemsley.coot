@@ -1,0 +1,15 @@
+diff --git a/Code/GraphMol/MolInterchange/CMakeLists.txt b/Code/GraphMol/MolInterchange/CMakeLists.txt
+index 3359355..c278793 100644
+--- a/Code/GraphMol/MolInterchange/CMakeLists.txt
++++ b/Code/GraphMol/MolInterchange/CMakeLists.txt
+@@ -1,7 +1,9 @@
+ 
++find_package(Boost REQUIRED CONFIG COMPONENTS charconv)
++
+ rdkit_library(MolInterchange
+               Parser.cpp Writer.cpp
+-              LINK_LIBRARIES GraphMol)
++              LINK_LIBRARIES GraphMol Boost::charconv)
+ target_compile_definitions(MolInterchange PRIVATE RDKIT_MOLINTERCHANGE_BUILD)
+ target_compile_definitions(MolInterchange PRIVATE BOOST_JSON_STATIC_LINK)
+ 

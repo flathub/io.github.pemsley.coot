@@ -106,8 +106,8 @@ modules:
           --config-settings="cmake.args=-Dnanobind_DIR=/app/lib/python3.13/site-packages/nanobind/cmake"
     sources:
       - type: archive
-        url: https://files.pythonhosted.org/packages/bc/44/a79ab40b14ce3bf380ccac07c4ba3053f90c0c4f9f6bb371ea3304ac3fb6/servalcat-0.5.0.tar.gz
-        sha256: 1eb4fbf52080caeee96d1deaf52b3bd3b1eb7e10c15a2b60b23fbdef57a441fc
+        url: https://files.pythonhosted.org/packages/cd/81/6296c8e438209f49ef7209834a8b7215051b7f5cfaaf257e95d21d6d5605/servalcat-0.4.142.tar.gz
+        sha256: 37a0ecd8e880abf8fa1ab17584cee077023b29506612622abc21b73aebd5bdd8
         x-checker-data:
           type: pypi
           name: servalcat
@@ -324,7 +324,7 @@ modules:
     buildsystem: simple
     build-commands:
       - ./bootstrap.sh --without-icu --with-python=python3.13 --with-python-root=/usr
-        --with-libraries=python,regex,thread,serialization,iostreams,program_options
+        --with-libraries=python,regex,thread,serialization,iostreams,program_options,charconv
         --prefix=/app --libdir=/app/lib
       - ./b2 install --prefix=/app --libdir=/app/lib linkflags=-L/usr/lib python=3.13
         -d2 -j$FLATPAK_BUILDER_N_JOBS threading=multi link=shared,static
@@ -577,6 +577,8 @@ modules:
         x-checker-data:
           type: git
           tag-pattern: ^Release_([0-9]+_[0-9]+_[0-9]+)$
+      - type: patch
+        path: patches/rdkit-boost-charconv.patch  # Boost 1.93 JSON uses compiled Charconv
       - type: archive
         url: https://github.com/schrodinger/maeparser/archive/refs/tags/v1.3.1.tar.gz
         sha256: a8d80f67d1b9be6e23b9651cb747f4a3200132e7d878a285119c86bf44568e36
